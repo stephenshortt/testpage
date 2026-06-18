@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Shortt – Master of Ceremonies</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0d1b2a;
+      --gold: #c9a84c;
+      --gold-light: #e8c97e;
+      --off-white: #f5f3ef;
+      --mid-gray: #6b7280;
+      --light-gray: #e5e7eb;
+      --text: #1a1a2e;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Georgia', serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.7;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(13,27,42,0.97);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo {
+      color: var(--gold);
+      font-size: 1.1rem;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+    nav a.cta-nav {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.5rem 1.25rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-family: sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    nav a.cta-nav:hover { background: var(--gold-light); }
+
+    /* ── SECTIONS ── */
+    section { width: 100%; }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 7rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(13,27,42,0.92) 45%, rgba(13,27,42,0.5) 100%);
+      z-index: 1;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=80') center/cover no-repeat;
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+    }
+    .hero-eyebrow {
+      font-family: sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.15;
+      font-weight: normal;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 em {
+      color: var(--gold);
+      font-style: normal;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 0.75rem;
+      max-width: 560px;
+    }
+    .hero .sub {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 2.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.85rem 2rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-family: sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--gold-light); }
+
+    /* ── HERO IMAGE CARD ── */
+    .hero-image-card {
+      background: var(--navy);
+      padding: 4rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .stage-image {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 6px;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      background: #1a2a3a;
+      display: block;
+    }
+    .stage-caption {
+      text-align: center;
+      color: rgba(255,255,255,0.6);
+      font-family: sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+    }
+    .stage-caption strong {
+      color: var(--gold);
+      font-weight: normal;
+    }
+
+    /* ── CITIES ── */
+    .cities {
+      background: var(--off-white);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .cities h3 {
+      font-family: sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--mid-gray);
+      margin-bottom: 2rem;
+    }
+    .city-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.5rem;
+      max-width: 700px;
+      margin: 0 auto 1.75rem;
+    }
+    .city-list span {
+      font-size: 1.05rem;
+      color: var(--navy);
+      font-weight: 500;
+    }
+    .cities-stat {
+      font-family: sans-serif;
+      font-size: 0.82rem;
+      color: var(--mid-gray);
+      letter-spacing: 0.08em;
+    }
+    .cities-stat span { margin: 0 0.5rem; color: var(--gold); }
+
+    /* ── PROBLEM ── */
+    .problem {
+      padding: 6rem 2rem;
+      background: #fff;
+    }
+    .problem .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .problem h2 {
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      line-height: 1.25;
+      margin-bottom: 1.5rem;
+    }
+    .problem p { color: #444; font-size: 1.05rem; margin-bottom: 1rem; }
+    .problem-img {
+      width: 100%;
+      border-radius: 6px;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: #ddd;
+    }
+
+    /* ── WHAT I BRING ── */
+    .bring {
+      background: var(--navy);
+      color: #fff;
+      padding: 6rem 2rem;
+    }
+    .bring .intro {
+      max-width: 640px;
+      margin: 0 auto 3.5rem;
+      text-align: center;
+    }
+    .bring h2 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 1rem;
+    }
+    .bring .intro p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 6px;
+      padding: 2rem;
+    }
+    .card-icon {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      color: var(--gold);
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+      font-family: sans-serif;
+      font-weight: 700;
+    }
+    .card p {
+      color: rgba(255,255,255,0.75);
+      font-size: 0.92rem;
+      line-height: 1.7;
+    }
+
+    /* ── ABOUT ── */
+    .about {
+      padding: 6rem 2rem;
+      background: var(--off-white);
+    }
+    .about .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-img {
+      width: 100%;
+      border-radius: 6px;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      background: #ccc;
+    }
+    .about-text h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      margin-bottom: 1.25rem;
+      line-height: 1.25;
+    }
+    .about-text p {
+      color: #444;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ── EVENTS ── */
+    .events {
+      padding: 6rem 2rem;
+      background: #fff;
+    }
+    .events h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+    .events .sub-text {
+      text-align: center;
+      color: var(--mid-gray);
+      font-size: 0.95rem;
+      max-width: 560px;
+      margin: 0 auto 3rem;
+    }
+    .events-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      max-width: 900px;
+      margin: 0 auto;
+      align-items: start;
+    }
+    .events-img {
+      width: 100%;
+      border-radius: 6px;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: #ddd;
+    }
+    .events ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .events ul li {
+      padding-left: 1.5rem;
+      position: relative;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .events ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* ── WORKING WITH ME ── */
+    .working {
+      background: var(--navy);
+      color: #fff;
+      padding: 6rem 2rem;
+    }
+    .working h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+    .working .sub-text {
+      color: rgba(255,255,255,0.65);
+      text-align: center;
+      font-size: 0.95rem;
+      max-width: 560px;
+      margin: 0 auto 3.5rem;
+    }
+    .working-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      max-width: 1080px;
+      margin: 0 auto 4rem;
+    }
+    .working-card {
+      border-left: 3px solid var(--gold);
+      padding-left: 1.5rem;
+    }
+    .working-card h3 {
+      color: var(--gold);
+      font-family: sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+    .working-card p {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.92rem;
+      line-height: 1.7;
+    }
+
+    /* ── PARTNER ── */
+    .partner {
+      background: var(--off-white);
+      padding: 5rem 2rem;
+    }
+    .partner .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .partner h2 {
+      font-size: clamp(1.5rem, 2.2vw, 2rem);
+      margin-bottom: 1.25rem;
+      line-height: 1.3;
+    }
+    .partner p {
+      color: #444;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+    .partner blockquote {
+      border-left: 3px solid var(--gold);
+      padding-left: 1.25rem;
+      margin-top: 1.5rem;
+      font-style: italic;
+      color: #555;
+      font-size: 0.95rem;
+    }
+    .partner blockquote cite {
+      display: block;
+      margin-top: 0.5rem;
+      font-style: normal;
+      font-family: sans-serif;
+      font-size: 0.82rem;
+      color: var(--mid-gray);
+    }
+    .partner-img {
+      width: 100%;
+      border-radius: 6px;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: #ccc;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials {
+      background: #fff;
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+    .testimonials h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      margin-bottom: 0.5rem;
+    }
+    .testimonials .label {
+      font-family: sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 3rem;
+    }
+    .testimonial-card {
+      background: var(--off-white);
+      border-radius: 8px;
+      padding: 2.5rem;
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .testimonial-card p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #333;
+      margin-bottom: 1.5rem;
+    }
+    .testimonial-author strong {
+      display: block;
+      font-family: sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .testimonial-author span {
+      font-family: sans-serif;
+      font-size: 0.82rem;
+      color: var(--mid-gray);
+    }
+
+    /* ── GALLERY ── */
+    .gallery {
+      background: var(--navy);
+      padding: 5rem 2rem;
+    }
+    .gallery h2 {
+      text-align: center;
+      color: #fff;
+      font-size: clamp(1.4rem, 2vw, 1.8rem);
+      margin-bottom: 2.5rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .gallery-item {
+      aspect-ratio: 1;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #1a2a3a;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 0.85;
+      transition: opacity 0.2s;
+    }
+    .gallery-item:hover img { opacity: 1; }
+
+    /* ── FAQ ── */
+    .faq {
+      background: var(--off-white);
+      padding: 6rem 2rem;
+    }
+    .faq h2 {
+      text-align: center;
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      margin-bottom: 0.75rem;
+    }
+    .faq .sub-text {
+      text-align: center;
+      color: var(--mid-gray);
+      font-size: 0.95rem;
+      margin-bottom: 3rem;
+    }
+    .faq-groups {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 4rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .faq-group h3 {
+      font-family: sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+    .faq-group details {
+      border-bottom: 1px solid var(--light-gray);
+      padding: 0.75rem 0;
+    }
+    .faq-group summary {
+      cursor: pointer;
+      font-size: 0.92rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: sans-serif;
+    }
+    .faq-group summary::after { content: '+'; color: var(--gold); font-size: 1.1rem; }
+    .faq-group details[open] summary::after { content: '−'; }
+    .faq-group details p {
+      font-size: 0.88rem;
+      color: #555;
+      padding-top: 0.6rem;
+      line-height: 1.7;
+    }
+
+    /* ── CTA FOOTER ── */
+    .cta-footer {
+      background: var(--navy);
+      color: #fff;
+      padding: 6rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-footer::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=60') center/cover no-repeat;
+      opacity: 0.12;
+    }
+    .cta-footer-content { position: relative; z-index: 1; }
+    .cta-footer h2 {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      margin-bottom: 1rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .cta-footer p {
+      color: rgba(255,255,255,0.72);
+      max-width: 500px;
+      margin: 0 auto 2.5rem;
+      font-size: 1rem;
+    }
+
+    footer {
+      background: #080f18;
+      color: rgba(255,255,255,0.35);
+      text-align: center;
+      padding: 1.5rem;
+      font-family: sans-serif;
+      font-size: 0.78rem;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .problem .container,
+      .about .container,
+      .partner .container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .events-grid { grid-template-columns: 1fr; }
+      .faq-groups { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="logo" href="#">Stephen Shortt · MC</a>
+  <a class="cta-nav" href="https://calendly.com/stephenshortt" target="_blank" rel="noopener">Book a Virtual Coffee</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Master of Ceremonies</p>
+    <h1>An MC Who <em>Lifts The Room</em> — And Keeps It There</h1>
+    <p>Professionalism, business credibility, humour, and the flexibility to ad lib anything that comes your way.</p>
+    <p class="sub">From 150 to 2,200+ attendees, on stages all over the world in a myriad of settings, stages, and configurations.</p>
+    <a class="btn" href="https://calendly.com/stephenshortt" target="_blank" rel="noopener">Book a Virtual Coffee</a>
+  </div>
+</section>
+
+<!-- STAGE IMAGE -->
+<section class="hero-image-card">
+  <img class="stage-image"
+       src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1200&q=80"
+       alt="Stephen Shortt MC on a large international conference stage in front of a packed auditorium" />
+  <p class="stage-caption"><strong>On Stage · International Conference</strong><br>
+    Holding the room in a packed auditorium — one of dozens of global stages.</p>
+</section>
+
+<!-- CITIES -->
+<section class="cities">
+  <div class="container">
+    <h3>Trusted On Stages In</h3>
+    <div class="city-list">
+      <span>Dublin</span><span>London</span><span>Athens</span><span>Berlin</span>
+      <span>Lisbon</span><span>Madrid</span><span>Malta</span><span>Bahrain</span>
+      <span>Cape Town</span><span>Tunisia</span><span>Bangkok</span><span>Sri Lanka</span>
+      <span>Dallas</span><span>Toronto</span><span>Sydney</span>
+    </div>
+    <p class="cities-stat">5 continents <span>·</span> audiences from 150 to 2,200+</p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <div>
+      <h2>The Wrong MC Can Sink A Great Event</h2>
+      <p>You've spent months planning. The speakers are world-class, the venue is set, the programme is tight. Then a flat host kills the energy, mispronounces sponsor names, fumbles a panel, or freezes when the schedule slips.</p>
+      <p>Your audience won't remember the deck. They'll remember how the event felt. The MC sets that feeling.</p>
+    </div>
+    <img class="problem-img"
+         src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80"
+         alt="Stephen Shortt MC drawing laughter from a packed conference ballroom" />
+  </div>
+</section>
+
+<!-- WHAT I BRING -->
+<section class="bring">
+  <div class="container">
+    <div class="intro">
+      <h2>What I Bring To The Stage</h2>
+      <p>More than a voice with a script. A facilitator, business operator, and people-reader who keeps your event sharp, connected, and on time.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">💼</div>
+        <h3>Business Knowledge</h3>
+        <p>Two decades leading and advising organisations means I speak the language of the room — founders, entrepreneurs, executives, operators, and global teams.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">😄</div>
+        <h3>Humour &amp; Warmth</h3>
+        <p>Events should feel alive. I bring genuine humour, energy, and human connection that makes audiences lean in rather than check their phones.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Flexibility &amp; Ad Lib</h3>
+        <p>Run-of-show changes, technical hiccups, surprise speakers — I roll with it. Sharp improvisation keeps the event flowing without missing a beat.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧠</div>
+        <h3>Psychometrics &amp; People Insight</h3>
+        <p>Accredited and proficient in a range of psychometric tools and insights. I read rooms, panellists, and audiences quickly — then tailor tone, pace, and questions in real time.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Entrepreneurial Edge</h3>
+        <p>Founder, operator, investor, and family business succession expert. I add commercial flavour and credibility to any business event, from product launches to industry summits.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎯</div>
+        <h3>Leadership Experience</h3>
+        <p>Years of facilitating boardrooms, peer forums, large-scale conferences, and leadership academies mean the stage is just another room I know how to lead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="container">
+    <img class="about-img"
+         src="https://images.unsplash.com/photo-1560523160-754a9e25c68f?w=800&q=80"
+         alt="Stephen Shortt MC at the 2026 EO Global Leadership Conference" />
+    <div class="about-text">
+      <h2>Who's Behind The Microphone</h2>
+      <p>I'm Stephen Shortt — facilitator, founder, and long-time MC for international business events. I've hosted everything from intimate leadership dinners of 150 to flagship conferences of 2,200+ across five continents.</p>
+      <p>My background blends entrepreneurship, leadership development, and a broad range of accredited psychometric tools and insights. That mix means I understand the business, read the room, and adapt instantly — whether I'm handing over to a Fortune 500 CEO or steering a panel back on track.</p>
+      <p>Clients keep rebooking because I don't just host the event — I help it land.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events">
+  <div class="container">
+    <h2>Events I Host</h2>
+    <p class="sub-text">If it's a business event with an audience, a programme, and high reputational stakes — I can hold it together and make it shine.</p>
+    <div class="events-grid">
+      <img class="events-img"
+           src="https://images.unsplash.com/photo-1459865264687-595d652de67e?w=800&q=80"
+           alt="Stephen Shortt sharing a fun moment with a co-host on stage" />
+      <ul>
+        <li>Conferences &amp; Industry Summits (150 – 2,200+ attendees)</li>
+        <li>Awards Ceremonies &amp; Gala Dinners</li>
+        <li>Product Launches &amp; Brand Activations</li>
+        <li>Panel Moderation &amp; Fireside Chats</li>
+        <li>Internal Kick-Offs, Town Halls &amp; Leadership Offsites</li>
+        <li>Multi-day Festivals &amp; Member Events</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WORKING WITH ME -->
+<section class="working">
+  <div class="container">
+    <h2>Working With Me</h2>
+    <p class="sub-text">Great events aren't built on the day — they're shaped in the weeks leading up to it. I work as a true collaborator with organisers to bring your vision to life.</p>
+    <div class="working-grid">
+      <div class="working-card">
+        <h3>Collaborative &amp; Flexible</h3>
+        <p>I plug into your team and your way of working. Run-of-show changes, last-minute pivots, evolving briefs — I roll with it and keep things moving.</p>
+      </div>
+      <div class="working-card">
+        <h3>Thoughtful Ideas</h3>
+        <p>Drawing on years of hosting global events, I share what's worked (and what hasn't) — bringing fresh ideas for moments, segues, and audience engagement that lift the whole programme.</p>
+      </div>
+      <div class="working-card">
+        <h3>Shaping the Tone</h3>
+        <p>From playful to polished, intimate to high-energy — we'll align on the right tone for your audience and brand, so every moment on stage feels intentional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNER -->
+<section class="partner">
+  <div class="container">
+    <div>
+      <h2>A Partner, Not Just a Performer</h2>
+      <p>Long before the lights go up, I'm on calls with organisers — reviewing the agenda, sharpening transitions, suggesting ways to weave themes through the day, and helping make speakers and segments shine.</p>
+      <p>I treat your event like my own. That means asking the right questions, sharing experience from hundreds of stages, and being genuinely invested in the success of the programme — not just my time on stage.</p>
+      <blockquote>
+        "I always look forward to working with him."
+        <cite>— Tamarin Gillwald Morell, Global GSEA Director</cite>
+      </blockquote>
+    </div>
+    <img class="partner-img"
+         src="https://images.unsplash.com/photo-1544531585-9847b68c8c86?w=800&q=80"
+         alt="Stephen Shortt collaborating with event organisers as MC" />
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <p class="label">What Clients Say</p>
+    <h2>Trusted By Event Organisers</h2>
+    <br />
+    <div class="testimonial-card">
+      <p>"Stephen is one of the best presenters I have seen on stage. An excellent communicator, incredibly witty and to the point.</p>
+      <p>He has a lovely charm — not just because he's Irish — but because he captures you in every moment, commanding attention with thoughtful and thought-provoking topics.</p>
+      <p>I feel at ease watching him on stage."</p>
+      <div class="testimonial-author">
+        <strong>Hannilee Fish</strong>
+        <span>The Mindful Lawyer UK</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container">
+    <h2>On Stage</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=70" alt="Stephen Shortt presenting on stage" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=70" alt="Stephen Shortt addressing a large audience" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&q=70" alt="Stephen Shortt moderating a panel" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1459865264687-595d652de67e?w=400&q=70" alt="Stephen Shortt MC hosting on stage" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1560523160-754a9e25c68f?w=400&q=70" alt="Stephen Shortt presenting at a business school" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1544531585-9847b68c8c86?w=400&q=70" alt="Stephen Shortt working the room with a microphone" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=400&q=70" alt="Stephen Shortt interviewing on stage" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=400&q=70" alt="Stephen Shortt closing a keynote on stage" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400&q=70" alt="Stephen Shortt MC mid-introduction" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&q=70" alt="Stephen Shortt presenting at a university" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=400&q=70" alt="Stephen Shortt MC on stage at a global conference" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=400&q=70" alt="Stephen Shortt engaging with an attendee" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <p class="sub-text">Everything you might want to know before we jump on a call.</p>
+    <div class="faq-groups">
+      <div class="faq-group">
+        <h3>About the Role &amp; Preparation</h3>
+        <details>
+          <summary>How far in advance do you need to be briefed?</summary>
+          <p>Ideally 4–6 weeks out, though I've stepped in with far less notice. The earlier, the better — it means more time to craft transitions and sharpen the flow.</p>
+        </details>
+        <details>
+          <summary>What does your prep process look like?</summary>
+          <p>I review the full agenda, have calls with key organisers and sometimes speakers, and research the themes, sponsors, and audience context thoroughly before the event.</p>
+        </details>
+        <details>
+          <summary>Do you work from a script?</summary>
+          <p>No — I work from notes and structure. This keeps delivery natural and gives me the flexibility to adapt in the moment.</p>
+        </details>
+        <details>
+          <summary>How do you handle last-minute changes?</summary>
+          <p>Calmly and quickly. Schedule slips, speaker drop-outs, and technical issues are part of live events. I'm trained for exactly these moments.</p>
+        </details>
+      </div>
+      <div class="faq-group">
+        <h3>Logistics &amp; Practicalities</h3>
+        <details>
+          <summary>Do you travel internationally?</summary>
+          <p>Yes — I'm regularly on stages across Europe, the Middle East, Africa, Asia, and the Americas. Travel and accommodation logistics are handled as part of the booking.</p>
+        </details>
+        <details>
+          <summary>Can you MC multi-day events?</summary>
+          <p>Absolutely. Multi-day conferences and festivals are a regular part of my work. I maintain energy and consistency across the full programme.</p>
+        </details>
+        <details>
+          <summary>Do you bring your own equipment?</summary>
+          <p>No — I work with the event's AV and production team. I'm comfortable with any standard conference setup.</p>
+        </details>
+        <details>
+          <summary>Do you host hybrid or virtual events as well as in-person?</summary>
+          <p>Yes, I've hosted hybrid and fully virtual events. The approach adapts but the core principles — energy, clarity, and connection — remain the same.</p>
+        </details>
+      </div>
+      <div class="faq-group">
+        <h3>Style &amp; Fit</h3>
+        <details>
+          <summary>How do you adapt your tone for different audiences?</summary>
+          <p>Through research and listening. Before every event I understand the audience, the brand, and the desired feeling — then calibrate accordingly, from formal and polished to warm and playful.</p>
+        </details>
+        <details>
+          <summary>Can you also deliver a keynote or facilitate a session on the same day?</summary>
+          <p>Yes. I regularly combine MC duties with keynote delivery or workshop facilitation on the same programme.</p>
+        </details>
+        <details>
+          <summary>Have you worked with simultaneous translation or multilingual audiences?</summary>
+          <p>Yes — I've worked with translation booths and multilingual audiences across Europe, the Middle East, and Asia, adjusting pace and phrasing accordingly.</p>
+        </details>
+      </div>
+      <div class="faq-group">
+        <h3>Booking</h3>
+        <details>
+          <summary>Do you work directly with event organisers or through an agency?</summary>
+          <p>Both. I work directly with organisers and also through speakers' agencies and event management companies.</p>
+        </details>
+        <details>
+          <summary>What's the best way to check availability?</summary>
+          <p>Book a virtual coffee using the button on this page — it's a 15-minute call and we'll know quickly if we're a fit and if I'm available.</p>
+        </details>
+        <details>
+          <summary>Do you have a showreel or footage we can share internally?</summary>
+          <p>Yes — happy to share footage and references once we've had an initial conversation.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FOOTER -->
+<section class="cta-footer">
+  <div class="cta-footer-content">
+    <h2>Let's Talk About Your Next Event</h2>
+    <p>Tell me about the audience, the agenda, and the outcome you want. Fifteen minutes over a virtual coffee is usually enough to know if we're a fit.</p>
+    <a class="btn" href="https://calendly.com/stephenshortt" target="_blank" rel="noopener">Book a Virtual Coffee</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Stephen Shortt. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
