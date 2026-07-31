@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Employers - Talent Select</title>
-<meta name="description" content="Talent Select uses personality and aptitude assessments, including the OPI, to match the right candidate to your open role.">
+<title>For Employers | Fewer Bad Hires, Backed By Data</title>
+<meta name="description" content="Personality and aptitude assessments, including the OPI, match the right candidate to your open role, so you interview fewer wrong people.">
 <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,21 +14,20 @@
 <body>
 
 <header class="site-header">
-  <div class="container">
+  <div class="container-tight">
     <a href="index.html" class="brand">
-      <img src="assets/logo-mark.svg" alt="Talent Select">
-      TalentSelect
+      <img src="https://talentselectsite.lovable.app/__l5e/assets-v1/9692d199-b49d-4c62-a03e-07523f5dff43/talent-select-logo-dark.png" alt="Talent Select">
     </a>
     <nav class="main-nav">
       <a href="how-it-works.html">How It Works</a>
-      <a href="for-employers.html" class="active">Employers</a>
-      <a href="for-recruitment-companies.html">Agencies</a>
+      <a href="for-employers.html" class="active">For Employers</a>
+      <a href="for-recruitment-companies.html">For Recruiters</a>
       <a href="assessments.html">Assessments</a>
       <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
     </nav>
     <div class="header-actions">
-      <a href="contact.html" class="btn btn-primary btn-sm">Talk To Us</a>
+      <a href="tel:+35314972067" class="header-phone">+353 1 497 2067</a>
+      <a href="contact.html" class="btn-base btn-primary">Talk To Us</a>
       <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">
         <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
@@ -41,70 +40,133 @@
     <a href="for-recruitment-companies.html">For Recruitment Companies</a>
     <a href="assessments.html">Assessments</a>
     <a href="about.html">About</a>
-    <a href="contact.html" class="btn btn-primary">Talk To Us</a>
+    <a href="contact.html" class="btn-base btn-primary">Talk To Us</a>
   </div>
 </header>
 
 <main>
 
-  <section class="page-hero">
-    <div class="page-hero-media">
-      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1800&q=80"
-           alt="Hiring team collaborating on a shortlist"
-           onerror="this.parentElement.classList.add('img-fail');this.remove()">
-    </div>
-    <div class="page-hero-scrim"></div>
-    <div class="container page-hero-inner reveal">
-      <span class="eyebrow eyebrow-light">For Employers &amp; HR Leaders</span>
+  <section class="page-hero surface-deep">
+    <div class="container-tight">
+      <span class="eyebrow">For employers</span>
       <h1>Say Goodbye to Bad Hires and Wasted Time.</h1>
-      <p class="lede lede-light">Talent Select uses personality and aptitude assessments, including the OPI, to match the right candidate to your open role, so you spend less time interviewing the wrong people and more time growing your business.</p>
-      <div class="hero-actions">
-        <a href="contact.html" class="btn btn-light">Talk To Us About Your Next Hire</a>
+      <p class="lede">Talent Select uses personality and aptitude assessments, including the OPI, to match the right candidate to your open role, so you spend less time interviewing the wrong people and more time growing your business.</p>
+    </div>
+  </section>
+
+  <section class="bad-hire-cost surface-deep reveal" style="padding-top:0;">
+    <div class="container-tight">
+      <span class="eyebrow">The real cost</span>
+      <h2 style="margin-top:16px;max-width:44rem;">A Bad Hire Costs Far More Than the Salary You Agreed.</h2>
+      <div class="bhc-intro">
+        <p>Put in the salary you are planning to offer and see the range a mis-hire typically works out at, before recruitment starts.</p>
+      </div>
+
+      <div class="bhc-panel" data-bhc-root>
+        <div class="bhc-input-row">
+          <div>
+            <label class="bhc-input-label" for="bhc-salary-employers">Enter the Annual Salary for the Role</label>
+            <div class="bhc-input-wrap">
+              <span class="bhc-symbol" data-bhc-symbol>&euro;</span>
+              <input type="text" inputmode="numeric" id="bhc-salary-employers" data-bhc-input aria-label="Annual salary for the role">
+              <select data-bhc-currency aria-label="Currency">
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="USD">USD</option>
+              </select>
+            </div>
+          </div>
+          <p class="bhc-helper">Commonly cited at 3-5x annual salary across recruiting industry research. The three estimates below update as you type.</p>
+        </div>
+
+        <div class="bhc-tiers">
+          <div class="bhc-tier" style="border-top-color:#E0A32E;">
+            <span class="tier-label">Conservative estimate</span>
+            <p class="tier-value" data-bhc-tier="3" style="color:#E0A32E;">&euro;150,000</p>
+            <span class="tier-mult">3x annual salary</span>
+            <p class="tier-body">Recruitment spend, notice periods, and the ramp-up time you never get back.</p>
+          </div>
+          <div class="bhc-tier" style="border-top-color:#D97B29;">
+            <span class="tier-label">Typical estimate</span>
+            <p class="tier-value" data-bhc-tier="4" style="color:#D97B29;">&euro;200,000</p>
+            <span class="tier-mult">4x annual salary</span>
+            <p class="tier-body">Add management time, retraining, and the drag on the wider team.</p>
+          </div>
+          <div class="bhc-tier" style="border-top-color:#C0392B;">
+            <span class="tier-label">Severe estimate</span>
+            <p class="tier-value" data-bhc-tier="5" style="color:#C0392B;">&euro;250,000</p>
+            <span class="tier-mult">5x annual salary</span>
+            <p class="tier-body">Client damage, missed targets, and knock-on turnover in senior or revenue-facing roles.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bhc-consequences">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Lost Productivity</h3>
+          <p>Months of ramp-up time before a mis-hire is recognised and addressed.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 4.2a3 3 0 0 1 0 5.8M20 20c0-2.6-1.8-4.8-4-5.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Team Disruption</h3>
+          <p>Remaining team members absorb the gap, risking burnout and turnover of their own.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Recruitment Costs</h3>
+          <p>Agency fees, advertising, and interview time, all paid again when the role is re-filled.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 7l7 7 4-4 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 17h6v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Client &amp; Revenue Impact</h3>
+          <p>Delayed work, missed targets, and strain on client relationships in the meantime.</p>
+        </div>
+      </div>
+
+      <p class="bhc-full-note">These are the costs that rarely appear on a hiring budget: the quarter lost to ramp-up, the second recruitment round, and the workload that lands on everyone else in the meantime. A structured assessment step is a small fraction of that range.</p>
+
+      <div class="bhc-closing">
+        <p>This is the exact cost Talent Select's assessments are built to avoid. See how the OPI helps you get it right the first time.</p>
+        <div class="hero-actions">
+          <a href="how-it-works.html" class="btn-base btn-olive">See How It Works <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="contact.html" class="btn-base btn-outline-dark">Talk To Us</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="container">
-      <div class="alt-row reveal">
-        <div class="alt-copy">
-          <h2>Resumes and Interviews Only Tell Half the Story.</h2>
-          <p>Traditional hiring leans hard on things that don't actually predict performance: how polished someone's CV looks, how well they perform under interview-room pressure, or plain unconscious bias. Talent Select's assessments focus on what actually matters, a candidate's qualifications, personality, and working style, so the best-fit candidate rises to the top, not just the best interviewer.</p>
-        </div>
-        <div class="alt-media">
-          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
-               alt="HR leader reviewing candidate profiles"
-               onerror="this.parentElement.classList.add('img-fail');this.remove()">
-        </div>
+    <div class="container-tight two-col-media">
+      <div class="reveal">
+        <span class="eyebrow">Why it works</span>
+        <h2 style="margin-top:16px;">Resumes and Interviews Only Tell Half the Story.</h2>
+        <p>Traditional hiring leans hard on things that don't actually predict performance: how polished someone's CV looks, how well they perform under interview-room pressure, or plain unconscious bias. Talent Select's assessments focus on what actually matters, a candidate's qualifications, personality, and working style, so the best-fit candidate rises to the top, not just the best interviewer.</p>
+      </div>
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80"
+             alt="A hiring manager reading a candidate assessment profile"
+             onerror="this.parentElement.classList.add('img-fail')">
       </div>
     </div>
   </section>
 
-  <section class="section-alt">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Features &amp; Benefits</span>
-        <h2>Everything You Need to Hire With Confidence</h2>
-      </div>
-      <div class="card-grid reveal">
-        <div class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#013551" stroke-width="2"/><path d="M12 7v5l3 3" stroke="#013551" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
+  <section class="section-sand">
+    <div class="container-tight">
+      <span class="eyebrow">Features &amp; benefits</span>
+      <div class="card-grid-3 reveal" style="margin-top:32px;">
+        <div class="card-flat">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="2"/><path d="M14.5 8A6 6 0 1 1 8 14.5" stroke="currentColor" stroke-width="2"/></svg>
           <h3>Save Time &amp; Money</h3>
           <p>Fewer rounds of interviews, fewer costly mis-hires, less time re-training and re-hiring for the same seat.</p>
         </div>
-        <div class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#4F7359" stroke-width="2"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#4F7359" stroke-width="2" stroke-linecap="round"/></svg>
-          </div>
+        <div class="card-flat">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M2 21c0-4 3-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 14l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3>Discover Your Ideal Candidate</h3>
           <p>Talent Select works with you to define exactly what your ideal candidate looks like, qualifications, personality, and working style, before a single assessment is run.</p>
         </div>
-        <div class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#013551" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
+        <div class="card-flat">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
           <h3>Match Candidates to the Role</h3>
           <p>Every candidate is measured against your ideal profile, so you're comparing apples to apples instead of gut feelings.</p>
         </div>
@@ -113,116 +175,85 @@
   </section>
 
   <section>
-    <div class="container">
-      <div class="copy-block centered reveal">
-        <span class="eyebrow">Fairness</span>
+    <div class="container-tight" style="display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start;">
+      <svg viewBox="0 0 24 24" fill="none" style="width:48px;height:48px;color:var(--olive);flex-shrink:0;"><path d="M12 3v18M7 21h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 8l3-4 3 4M18 8l3-4 3 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 8h6M17 8h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <div class="reveal">
         <h2>A Fairer Process, By Design.</h2>
-        <p>Because assessments score candidates on job-relevant traits rather than background, appearance, or personal rapport, you get a defensible, bias-resistant selection process, one that holds up to scrutiny, and gives every candidate a genuinely fair shot.</p>
+        <p style="max-width:60ch;">Because assessments score candidates on job-relevant traits rather than background, appearance, or personal rapport, you get a defensible, bias-resistant selection process, one that holds up to scrutiny, and gives every candidate a genuinely fair shot.</p>
       </div>
     </div>
   </section>
 
-  <section class="section-alt">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Client Voices</span>
-        <h2>What Our Clients Say</h2>
-      </div>
-      <div class="testimonial-grid reveal">
-        <div class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Their assessments have been thorough and tailored to our needs whilst providing a professional and reliable service. We are happy to recommend ETC Consult.&rdquo;</p>
-          <div class="testimonial-author">
-            <div class="avatar-initials">HB</div>
-            <div>
-              <strong>Helen Bennett</strong>
-              <span>HR Manager, Irish Cement Ltd.</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <p class="testimonial-quote">&ldquo;Offering a holistic approach to talent selection with the use of internationally validated personality &amp; aptitude assessments, we can be confident of accurate profile matching enabling us to make informed decisions in our selection process.&rdquo;</p>
-          <div class="testimonial-author">
-            <div class="avatar-initials">MN</div>
-            <div>
-              <strong>Melissa Nangle</strong>
-              <span>Head of HR, .ie</span>
-            </div>
-          </div>
-        </div>
-      </div>
+  <section class="surface-deep">
+    <div class="container-tight testimonial-grid-dark reveal">
+      <figure>
+        <blockquote>&ldquo;Their assessments have been thorough and tailored to our needs whilst providing a professional and reliable service. We are happy to recommend ETC Consult.&rdquo;</blockquote>
+        <figcaption><strong>Helen Bennett</strong>, HR Manager, Irish Cement Ltd.</figcaption>
+      </figure>
+      <figure>
+        <blockquote>&ldquo;Offering a holistic approach to talent selection with the use of internationally validated personality &amp; aptitude assessments, we can be confident of accurate profile matching enabling us to make informed decisions in our selection process.&rdquo;</blockquote>
+        <figcaption><strong>Melissa Nangle</strong>, Head of HR, .ie</figcaption>
+      </figure>
     </div>
   </section>
 
   <section>
-    <div class="cta-simple reveal">
-      <h2>See Exactly What You'll Get.</h2>
-      <p>View a real sample report and see the level of detail behind every hiring decision Talent Select supports.</p>
-      <div class="hero-actions">
-        <a href="contact.html" class="btn btn-light">View Sample Report &rarr;</a>
+    <div class="container-tight">
+      <div class="callout-navy reveal">
+        <h2>See Exactly What You'll Get.</h2>
+        <p style="max-width:50ch;">View a real sample report and see the level of detail behind every hiring decision Talent Select supports.</p>
+        <a href="mailto:info@etcconsult.com?subject=Sample%20report%20request" class="btn-base btn-primary" style="margin-top:12px;">View Sample Report <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
   </section>
 
-  <section class="cta-section">
-    <div class="cta-band reveal">
-      <div class="cta-media">
-        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1600&q=80"
-             alt="Confident hiring decision"
-             onerror="this.parentElement.classList.add('img-fail');this.remove()">
-        <div class="cta-scrim"></div>
-      </div>
-      <div class="cta-content">
+  <section class="surface-deep">
+    <div class="container-tight cta-band reveal">
+      <div class="cta-copy">
         <h2>Ready to stop guessing and start hiring with confidence?</h2>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn btn-light">Contact Us Today</a>
-        </div>
       </div>
+      <a href="contact.html" class="btn-base btn-olive btn-lg">Contact Us Today <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="brand">
-          <img src="assets/logo-mark.svg" alt="Talent Select">
-          TalentSelect
-        </a>
-        <p>Internationally validated psychometric assessment, delivered by people who've done this for 40+ years. Part of ETC Consult Ltd.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Platform</h4>
-        <ul>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="assessments.html">Assessments</a></li>
-          <li><a href="for-employers.html">For Employers</a></li>
-          <li><a href="for-recruitment-companies.html">For Recruitment Companies</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Get In Touch</h4>
-        <ul>
-          <li><a href="tel:+35314972067">+353 1 497 2067</a></li>
-          <li><a href="mailto:info@etcconsult.com">info@etcconsult.com</a></li>
-          <li>10 Marlborough Court, Dublin 1, D01 EK77</li>
-        </ul>
-      </div>
+<footer class="site-footer surface-deep">
+  <div class="container-tight footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand">
+        <img src="https://talentselectsite.lovable.app/__l5e/assets-v1/eb0215cd-44fe-452c-aa9d-7de71441cdc1/talent-select-logo-white.png" alt="Talent Select" style="height:38px;">
+      </a>
+      <p>Psychometric assessment and evidence-based selection since 1985. Talent Select is a family-run business and part of ETC Consult Ltd.</p>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Talent Select, part of ETC Consult Ltd. All rights reserved.</span>
+    <div class="footer-col">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="for-employers.html">For Employers</a></li>
+        <li><a href="for-recruitment-companies.html">For Recruitment Companies</a></li>
+        <li><a href="assessments.html">Assessments</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:+35314972067">+353 1 497 2067</a></li>
+        <li><a href="mailto:info@etcconsult.com">info@etcconsult.com</a></li>
+        <li><span>10 Marlborough Court,<br>Dublin 1, D01 EK77, Ireland</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom-wrap">
+    <div class="container-tight footer-bottom">
+      <p>&copy; 2026 Talent Select, ETC Consult Ltd. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
+<script src="js/bad-hire-cost.js"></script>
 <script>
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
@@ -233,7 +264,7 @@
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.12 });
     reveals.forEach(function (el) { io.observe(el); });
   } else {
     reveals.forEach(function (el) { el.classList.add('in-view'); });
