@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#2E3A5C"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8A33D"/>
+      <stop offset="100%" stop-color="#E2572B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1000" cy="120" r="360" fill="#E8A33D" opacity="0.12"/>
+  <text x="80" y="180" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#E8A33D" font-weight="700" letter-spacing="2">THE SECOND ACT GUIDE</text>
+  <text x="80" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#FFFFFF" font-weight="700">The 5 Best Career Coaches</text>
+  <text x="80" y="370" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#FFFFFF" font-weight="700">for People Over 40</text>
+  <text x="80" y="440" font-family="Arial, sans-serif" font-size="30" fill="#D9D2C2">Ranked for 2026 — starting with our #1 pick</text>
+  <path d="M80 520 C 200 500, 260 470, 340 460 S 520 420, 620 380" stroke="url(#path)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="80" cy="520" r="12" fill="#fff"/>
+  <circle cx="620" cy="380" r="16" fill="#E2572B"/>
+</svg>
