@@ -8,8 +8,6 @@ export const CITIES = {
     name: "Dublin",
     blurb:
       "Ireland's biggest job market also has the deepest bench of career coaches and guidance counsellors. Here's where to start.",
-    context:
-      "Dublin's economy runs on tech, pharma, finance and a fast-growing scale-up scene, which means more lateral-move options than anywhere else in Ireland — but also more noise. A good coach here earns their fee by helping you cut through the options rather than adding to them.",
     services: [
       {
         name: "CareerFit",
@@ -53,8 +51,6 @@ export const CITIES = {
     name: "Cork",
     blurb:
       "Cork's career coaching scene ranges from recruitment-industry veterans to ICF-accredited life coaches. Here's a starting shortlist.",
-    context:
-      "Cork's job market leans heavily on pharma, medtech and manufacturing, alongside a growing tech presence — sectors where a coach who understands how internal transfers and re-skilling actually work can save you months of guessing.",
     services: [
       {
         name: "CareerFit",
@@ -98,8 +94,6 @@ export const CITIES = {
     name: "Galway",
     blurb:
       "From CAO guidance to executive career consultancy, Galway has options for every stage of a career change.",
-    context:
-      "Galway's economy is anchored by medtech, life sciences and a strong university and startup ecosystem — plus, as the hub for the wider west of Ireland, several services here also cover Mayo, Sligo and Roscommon.",
     services: [
       {
         name: "CareerFit",
@@ -143,8 +137,6 @@ export const CITIES = {
     name: "Limerick",
     blurb:
       "Limerick's career guidance providers span CAO advice for students through to executive coaching for adults changing course.",
-    context:
-      "Limerick's mid-west economy is built on manufacturing, medtech and a growing tech and services sector, with Shannon and the wider region feeding a steady stream of internal-transfer and re-skilling questions.",
     services: [
       {
         name: "CareerFit",

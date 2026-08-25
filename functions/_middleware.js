@@ -82,12 +82,6 @@ function renderCityPage(slug, city, host) {
   </section>
 
   <section class="section wrap">
-    <div class="card context-card">
-      <p>${city.context}</p>
-    </div>
-  </section>
-
-  <section class="section wrap">
     <h2>The shortlist</h2>
     <div class="card">
       ${items}
