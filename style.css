@@ -212,14 +212,55 @@ main {
   color: var(--accent);
 }
 
-.disclosure {
-  font-size: 0.85rem;
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.checklist li {
+  padding: 8px 0 8px 30px;
+  position: relative;
   color: var(--ink-soft);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 14px 18px;
-  margin-top: 32px;
+}
+
+.checklist li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.context-card {
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+}
+
+.best-for {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin: 0 0 6px !important;
+}
+
+.faq-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-item h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--ink-soft);
 }
 
 footer.site {
